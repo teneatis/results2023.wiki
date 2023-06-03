@@ -1,5 +1,5 @@
-Here there is the stage classification for each rally in wrc
-All results are in image format.
+Here there is the stage classification for each rally in wrc.<br>
+All Stage results are in image format.
 ## 01 - Monte Carlo
 ![Stages Classification Rally Monte Carlo](https://github.com/teneatis/results2023/blob/main/wrc/01_MonteCarloStagePositions.webp)
 ## 02 - Sweden
@@ -10,3 +10,4 @@ All results are in image format.
 ![Stages Classification Rally Croatia](https://github.com/teneatis/results2023/blob/main/wrc/04_CroatiaStagePositions.webp)
 ## 05 - Portugal
 ![Stages Classification Rally Portugal](https://github.com/teneatis/results2023/blob/main/wrc/05_Portugal/Portugal_Stages_Classification.png)
+## 06 - Sardegna
