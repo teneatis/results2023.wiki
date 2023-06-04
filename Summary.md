@@ -11,3 +11,4 @@ All Stage results are in image format.
 ## 05 - Portugal
 ![Stages Classification Rally Portugal](https://github.com/teneatis/results2023/blob/main/wrc/05_Portugal/Portugal_Stages_Classification.png)
 ## 06 - Sardegna
+![Stages Classification Rally Portugal](https://github.com/teneatis/results2023/blob/main/wrc/05_Portugal/Sardegna_Stages_Classification.png)
