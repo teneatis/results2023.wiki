@@ -7,7 +7,7 @@ All Stage results are in image format.
 ## 03 - Mexico
 ![Stages Classification Rally Mexico](https://github.com/teneatis/results2023/blob/main/wrc/03_MexicoStagePositions.webp)
 ## 04 - Croatia
-![Stages Classification Rally Croatia](https://github.com/teneatis/resuenyazlts2023/blob/main/wrc/04_CroatiaStagePositions.webp)
+![Stages Classification Rally Croatia](https://github.com/teneatis/results2023/blob/main/wrc/04_CroatiaStagePositions.webp)
 ## 05 - Portugal
 ![Stages Classification Rally Portugal](https://github.com/teneatis/results2023/blob/main/wrc/05_Portugal/Portugal_Stages_Classification.png)
 ## 06 - Sardegna
