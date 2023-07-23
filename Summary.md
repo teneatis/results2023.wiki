@@ -14,3 +14,5 @@ All Stage results are in image format.
 ![Stages Classification Rally Sardegna](https://github.com/teneatis/results2023/blob/main/wrc/06_Sardegna/Sardegna_Stages_Classification.jpg)
 ## 07 - Safari - Kenya
 ![Stages Classification Rally Safari - Kenya](https://github.com/teneatis/results2023/blob/main/wrc/07_kenya/Kenya_Stages_Classification.jpg)
+## 08 - Estonia
+![Stages Classification Rally Estonia](https://github.com/teneatis/results2023/blob/main/wrc/08_Estonia/Estonia_Stages_Classification.jpg)
