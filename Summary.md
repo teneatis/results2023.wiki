@@ -19,3 +19,6 @@ All Stage results are in image format.
 ## 09 - Finland
 ![Stages Classification Rally Finland](https://github.com/teneatis/results2023/blob/master/wrc/09_Finland/Finland_Stages_Classification.jpg)
 ## 10 - Acropolis
+![Stages Classification Rally Acropolis](https://github.com/teneatis/results2023/blob/master/wrc/10_Acropolis/Acropolis_Stages_Classification.png)
+## 11 - Chile
+![Stages Classification Rally Chile](https://github.com/teneatis/results2023/blob/master/wrc/11_Chile/Chile_Stages_Classification.png)
